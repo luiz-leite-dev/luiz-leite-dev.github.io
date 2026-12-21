@@ -1,9 +1,9 @@
 ---
 title: "Integração de eventos de campo: quando o ideal não está disponível"
 description: "Um caso real de decisão arquitetural: integrar com um sistema de terceiro sem tempo real, automatizando o caminho feliz e transformando a exceção em rascunho revisável."
-pubDatetime: 2026-12-21T12:00:00Z
+pubDatetime: 2026-12-21T01:08:00Z
 featured: false
-draft: true
+draft: false
 tags:
   - arquitetura-de-software
   - integracao
@@ -76,12 +76,12 @@ Regras da decisão:
 
 ## Trade-offs
 
-| Ganhamos | Pagamos |
-|---|---|
-| Entrega sem depender do terceiro | Dados sempre de D-1, sem tempo real |
-| Fim do cadastro duplicado nos casos completos | Um integrador para operar e monitorar |
-| Nenhum dado incompleto vira registro errado | Uma etapa manual residual, só nos rascunhos |
-| O usuário continua no controle do que falta | Agrupamento e validação viram responsabilidade nossa |
+| Ganhamos                                      | Pagamos                                              |
+| --------------------------------------------- | ---------------------------------------------------- |
+| Entrega sem depender do terceiro              | Dados sempre de D-1, sem tempo real                  |
+| Fim do cadastro duplicado nos casos completos | Um integrador para operar e monitorar                |
+| Nenhum dado incompleto vira registro errado   | Uma etapa manual residual, só nos rascunhos          |
+| O usuário continua no controle do que falta   | Agrupamento e validação viram responsabilidade nossa |
 
 No mundo ideal, o terceiro disponibilizaria uma API em tempo real ou um gatilho a cada registro, e o valor da solução seria maior. Dadas as restrições reais, entregamos o melhor desenho possível: automatizar o caminho feliz e transformar a exceção em trabalho guiado, em vez de erro silencioso.
 
