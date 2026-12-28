@@ -1,9 +1,9 @@
 ---
 title: "Impostos retidos no agronegócio: modernizar sem copiar o legado"
 description: "Um caso real de decisão arquitetural: transformar imposto em configuração por parceiro e operação, em vez de copiar para a web um legado onde cada novo imposto exigia campos novos em várias tabelas."
-pubDatetime: 2026-12-28T05:02:00Z
+pubDatetime: 2026-12-28T09:16:00Z
 featured: false
-draft: true
+draft: false
 tags:
   - arquitetura-de-software
   - legado
