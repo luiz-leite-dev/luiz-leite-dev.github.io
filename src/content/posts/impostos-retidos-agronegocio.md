@@ -83,7 +83,7 @@ Regras da decisão:
 | Novo imposto vira configuração, não alteração de tabelas e de vários pontos de manutenção | Modelagem mais complexa no início                                                     |
 | Configuração por parceiro e por operação, em vez de flags espalhadas por CFOP             | Entrega à frente da demanda real: o primeiro uso por uma cerealista veio meses depois |
 
-O ponto mais delicado foi a validação. No PDI registrei que optamos por não criar testes unitários para garantir o prazo; revisitando o caso, não havia pressão de prazo e não lembro se essa foi uma decisão explícita. O que houve foi validação manual dos cálculos, comparando os resultados do sistema com uma planilha de cálculo mantida pelo próprio time (negócio, arquiteto e desenvolvedores) — um oráculo independente da implementação.
+O ponto mais delicado foi a validação. Não havia pressão de prazo e, revisitando o caso, não lembro se abrir mão de testes unitários foi uma decisão explícita. O que houve foi validação manual dos cálculos, comparando os resultados do sistema com uma planilha de cálculo mantida pelo próprio time (negócio, arquiteto e desenvolvedores) — um oráculo independente da implementação.
 
 E há um risco que só aparece depois: como os primeiros clientes não calculavam retenções, o feedback real de uso só veio meses após a entrega, quando a primeira cerealista passou a usar a rotina. Construir à frente da demanda dá tempo para modelar bem, mas adia a prova mais importante, que é o uso real.
 
